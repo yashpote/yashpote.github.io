@@ -14,6 +14,10 @@ permalink: /news/
 
 <div class="news">
   <div class="news-item">
+    <div class="news-date">October 2026</div>
+    <div class="news-body">New preprint: <a href="https://arxiv.org/abs/2610.29798">Asymmetric Likelihood-Free Hypothesis Testing</a> (with Gunjan Kumar, Jonathan Scarlett).</div>
+  </div>
+  <div class="news-item">
     <div class="news-date">June 2026</div>
     <div class="news-body"><a href="http://arxiv.org/abs/2605.23225">Entropy Equivalence Testing</a> accepted at <strong>RANDOM 2026</strong>.</div>
   </div>

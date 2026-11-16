@@ -17,6 +17,10 @@ Here is my [CV](cv-yash.pdf). You can reach me at [yashppote@gmail.com](mailto:y
 <!-- Show only the latest ~5 items here. Older items live in news.md (/news/). -->
 <div class="news">
   <div class="news-item">
+    <div class="news-date">October 2026</div>
+    <div class="news-body">New preprint: <a href="https://arxiv.org/abs/2610.29798">Asymmetric Likelihood-Free Hypothesis Testing</a> (with Gunjan Kumar, Jonathan Scarlett).</div>
+  </div>
+  <div class="news-item">
     <div class="news-date">June 2026</div>
     <div class="news-body"><a href="http://arxiv.org/abs/2605.23225">Entropy Equivalence Testing</a> accepted at <strong>RANDOM 2026</strong>.</div>
   </div>
@@ -38,6 +42,11 @@ Here is my [CV](cv-yash.pdf). You can reach me at [yashppote@gmail.com](mailto:y
 &reg; indicates random author ordering.
 
 ### Distribution Testing
+
+<div class="publication-item">
+    [16] <span class="publication-title"><a href="https://arxiv.org/abs/2610.29798">Asymmetric Likelihood-Free Hypothesis Testing</a></span>
+    <span class="publication-authors">Gunjan Kumar, <strong>Yash Pote</strong>, Jonathan Scarlett</span>
+</div>
 
 <div class="publication-item">
     [15] <span class="publication-title"><a href="http://arxiv.org/abs/2605.23225">Entropy Equivalence Testing</a></span>
