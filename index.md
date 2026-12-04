@@ -48,78 +48,78 @@ Here is my [CV](cv-yash.pdf). You can reach me at [yashppote@gmail.com](mailto:y
 ### Distribution Testing
 
 <div class="publication-item">
-    [17] <span class="publication-title">An FPRAS for Total Variation Distance between Two Weightings of a d-DNNF</span>
+    [18] <span class="publication-title">An FPRAS for Total Variation Distance between Two Weightings of a d-DNNF</span>
      <span class="venue">(AAAI-27)</span><br>
     <span class="publication-authors">Xiliang Yang, <strong>Yash Pote</strong>, Timothy van Bremen</span>
 </div>
 
 <div class="publication-item">
-    [16] <span class="publication-title"><a href="https://arxiv.org/abs/2610.29798">Asymmetric Likelihood-Free Hypothesis Testing</a></span>
+    [17] <span class="publication-title"><a href="https://arxiv.org/abs/2610.29798">Asymmetric Likelihood-Free Hypothesis Testing</a></span>
     <span class="publication-authors">Gunjan Kumar, <strong>Yash Pote</strong>, Jonathan Scarlett</span>
 </div>
 
 <div class="publication-item">
-    [15] <span class="publication-title"><a href="http://arxiv.org/abs/2605.23225">Entropy Equivalence Testing</a></span>
+    [16] <span class="publication-title"><a href="http://arxiv.org/abs/2605.23225">Entropy Equivalence Testing</a></span>
      <span class="venue">(RANDOM-26)</span><br>
     <span class="publication-authors">Clément L. Canonne, <strong>Yash Pote</strong>, Jonathan Scarlett, Joy Qiping Yang</span>
 </div>
 
 <div class="publication-item">
-    [14] <span class="publication-title"><a href="https://arxiv.org/abs/2512.08376">A Distribution Testing Approach to Clustering Distributions</a></span>
+    [15] <span class="publication-title"><a href="https://arxiv.org/abs/2512.08376">A Distribution Testing Approach to Clustering Distributions</a></span>
      <span class="venue">(COLT-26)</span><br>
     <span class="publication-authors">Gunjan Kumar, <strong>Yash Pote</strong>, Jonathan Scarlett</span>
 </div>
 
 <div class="publication-item">
-    [13] <span class="publication-title"><a href="https://arxiv.org/abs/2506.20197v1">Zero-Shot Attribution for Large Language Models: A Distribution Testing Approach</a></span>
+    [14] <span class="publication-title"><a href="https://arxiv.org/abs/2506.20197v1">Zero-Shot Attribution for Large Language Models: A Distribution Testing Approach</a></span>
     <span class="publication-authors">Clément L. Canonne, <strong>Yash Pote</strong>, Uddalok Sarkar</span>
     <a href="https://github.com/uddaloksarkar/anubis" class="badge">code</a>
 </div>
 
 <div class="publication-item">
-    [12] <span class="publication-title"><a href="https://arxiv.org/abs/2512.06458v1">Instance Dependent Testing of Samplers using Interval Conditioning</a></span>
+    [13] <span class="publication-title"><a href="https://arxiv.org/abs/2512.06458v1">Instance Dependent Testing of Samplers using Interval Conditioning</a></span>
     <span class="venue">(AAAI-26)</span><br>
     <span class="publication-authors">Rishiraj Bhattacharyya, Sourav Chakraborty, <strong>Yash Pote</strong>, Uddalok Sarkar, Sayantan Sen</span>
 <a href="https://github.com/uddaloksarkar/lachesis" class="badge">code</a>
 </div>
 
 <div class="publication-item">
-    [11] <span class="publication-title"><a href="https://arxiv.org/abs/2505.12107">Learning Probabilistic Temporal Logic Specifications for Stochastic Systems</a></span>
+    [12] <span class="publication-title"><a href="https://arxiv.org/abs/2505.12107">Learning Probabilistic Temporal Logic Specifications for Stochastic Systems</a></span>
     <span class="venue">(IJCAI-25)</span><br>
     <span class="publication-authors">Rajarshi Roy, <strong>Yash Pote</strong>, David Parker, Marta Kwiatkowska</span>
 <a href="https://github.com/rajarshi008/PriTL" class="badge">code</a>
 </div>
 
 <div class="publication-item">
-    [10] <span class="publication-title"><a href="https://arxiv.org/abs/2308.04264">Distance Estimation for High-Dimensional Discrete Distributions</a></span>
+    [11] <span class="publication-title"><a href="https://arxiv.org/abs/2308.04264">Distance Estimation for High-Dimensional Discrete Distributions</a></span>
     <span class="venue">(AISTATS-25)</span><br>
     <span class="publication-authors">Gunjan Kumar &reg; Kuldeep S. Meel &reg; <strong>Yash Pote</strong></span>
 <a href="https://github.com/meelgroup/distesti" class="badge">code</a>
 </div>
 
 <div class="publication-item">
-    [9] <span class="publication-title"><a href="https://arxiv.org/abs/2312.10999">Testing Self-Reducible Samplers</a></span>
+    [10] <span class="publication-title"><a href="https://arxiv.org/abs/2312.10999">Testing Self-Reducible Samplers</a></span>
     <span class="venue">(AAAI-24)</span><br>
     <span class="publication-authors">Rishiraj Bhattacharyya, Sourav Chakraborty, <strong>Yash Pote</strong>, Uddalok Sarkar, Sayantan Sen</span>
     <a href="https://github.com/uddaloksarkar/cubeprobe" class="badge">code</a>
 </div>
 
 <div class="publication-item">
-    [8] <span class="publication-title"><a href="https://arxiv.org/abs/2306.13958">On Scalable Testing of Samplers</a></span>
+    [9] <span class="publication-title"><a href="https://arxiv.org/abs/2306.13958">On Scalable Testing of Samplers</a></span>
     <span class="venue">(NeurIPS-22)</span><br>
     <span class="publication-authors"><strong>Yash Pote</strong> &reg; Kuldeep S. Meel</span>
     <a href="https://github.com/meelgroup/barbarik" class="badge">code</a>
 </div>
 
 <div class="publication-item">
-    [7] <span class="publication-title"><a href="https://arxiv.org/abs/2112.04941">Testing Probabilistic Circuits</a></span>
+    [8] <span class="publication-title"><a href="https://arxiv.org/abs/2112.04941">Testing Probabilistic Circuits</a></span>
     <span class="venue">(NeurIPS-21)</span><br>
     <span class="publication-authors"><strong>Yash Pote</strong> &reg; Kuldeep S. Meel</span>
     <a href="https://github.com/meelgroup/teq" class="badge">code</a>
 </div>
 
 <div class="publication-item">
-    [6] <span class="publication-title"><a href="https://arxiv.org/abs/2010.12918">On Testing of Samplers</a></span>
+    [7] <span class="publication-title"><a href="https://arxiv.org/abs/2010.12918">On Testing of Samplers</a></span>
     <span class="venue">(NeurIPS-20)</span><br>
     <span class="publication-authors">Kuldeep S. Meel &reg; <strong>Yash Pote</strong> &reg; Sourav Chakraborty</span>
     <a href="https://meelgroup.github.io/files/slides/Neurips20-MPC.pdf" class="badge">slides</a>
@@ -130,7 +130,7 @@ Here is my [CV](cv-yash.pdf). You can reach me at [yashppote@gmail.com](mailto:y
 ### Combinatorial Solving
 
 <div class="publication-item">
-    [18] <span class="publication-title"><a href="https://arxiv.org/abs/2612.05167">DNFs and d-Ds are Superpolynomially Separated</a></span>
+    [6] <span class="publication-title"><a href="https://arxiv.org/abs/2612.05167">DNFs and d-Ds are Superpolynomially Separated</a></span>
     <span class="publication-authors">Timothy van Bremen, <strong>Yash Pote</strong></span>
 </div>
 
