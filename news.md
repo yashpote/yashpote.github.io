@@ -14,6 +14,14 @@ permalink: /news/
 
 <div class="news">
   <div class="news-item">
+    <div class="news-date">December 2026</div>
+    <div class="news-body">An FPRAS for Total Variation Distance between Two Weightings of a d-DNNF (with Xiliang Yang, Timothy van Bremen) accepted at <strong>AAAI 2027</strong>.</div>
+  </div>
+  <div class="news-item">
+    <div class="news-date">December 2026</div>
+    <div class="news-body">New note: <a href="https://arxiv.org/abs/2612.05167">DNFs and d-Ds are Superpolynomially Separated</a> (with Timothy van Bremen).</div>
+  </div>
+  <div class="news-item">
     <div class="news-date">October 2026</div>
     <div class="news-body">New preprint: <a href="https://arxiv.org/abs/2610.29798">Asymmetric Likelihood-Free Hypothesis Testing</a> (with Gunjan Kumar, Jonathan Scarlett).</div>
   </div>
