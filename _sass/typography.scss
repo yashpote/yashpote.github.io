@@ -58,13 +58,13 @@
         color: $accent;
         font-size: 0.9em;
         white-space: nowrap;
-        /* Month flush left, year flush right, so the years line up. */
-        text-align-last: justify;
+        /* Right-aligned, so the years line up. */
+        text-align: right;
     }
     .news-body { min-width: 0; }
     .news-more { margin: 4px 0 0; font-size: 0.9em; text-align: right; }
     @media (max-width: 550px) {
         .news-item { grid-template-columns: 1fr; gap: 2px; }
-        .news-date { text-align-last: auto; }
+        .news-date { text-align: left; }
     }
 }
