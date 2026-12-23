@@ -46,19 +46,25 @@
                 <img id="ins-logo" src="{{ site.ins_logo }}" />
             {% endif %}
             <a id="author-name" class="alignable pull-left" href="{{ site.baseurl }}">{{ site.title }}</a>
-            <ul id="navlist" class="alignable pull-right navbar-ul">
-                {% for x in site.nav %}
-                    {% if x.name == "Resume" %}
-                        <li class="alignable pull-left nav-list"><a target="_blank" href="{{ x.link }}">{{ x.name }}</a>
-                    {% else %}
-                        <li class="alignable pull-left nav-list"><a href="{{ x.link }}">{{ x.name }}</a>
-                    {% endif %}
-                    {% if forloop.last == false %}
-                        /
-                    {% endif %}
-                        </li>
-                {% endfor %}
-            </ul>
+            {% assign nav_items = site.nav %}
+            {% if page.hide_cv %}
+                {% assign nav_items = site.nav | where_exp: "item", "item.name != 'CV'" %}
+            {% endif %}
+            {% if nav_items.size > 0 %}
+                <ul id="navlist" class="alignable pull-right navbar-ul">
+                    {% for x in nav_items %}
+                        {% if x.name == "Resume" %}
+                            <li class="alignable pull-left nav-list"><a target="_blank" href="{{ x.link }}">{{ x.name }}</a>
+                        {% else %}
+                            <li class="alignable pull-left nav-list"><a href="{{ x.link }}">{{ x.name }}</a>
+                        {% endif %}
+                        {% if forloop.last == false %}
+                            /
+                        {% endif %}
+                            </li>
+                    {% endfor %}
+                </ul>
+            {% endif %}
         </div>
         <div style="clear:both"></div>
         <hr>

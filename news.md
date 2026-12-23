@@ -2,14 +2,15 @@
 layout: default
 title: News
 permalink: /news/
+hide_cv: true
 ---
 
 ## News archive
 
 <!--
   Full chronological news history (newest first).
-  When adding news: prepend the item here AND to the latest-5 list in index.md,
-  then trim index.md back to 5 items. This page keeps the complete record.
+  When adding news: prepend the item here AND to the latest-4 list in index.md,
+  then trim index.md back to 4 items. This page keeps the complete record.
 -->
 
 <div class="news">

@@ -6,7 +6,7 @@ layout: default
 
 I am a Research Fellow (postdoc) at the [National University of Singapore](https://www.comp.nus.edu.sg), where I am advised by [Jonathan Scarlett](https://www.comp.nus.edu.sg/~scarlett/). I completed my Ph.D. at NUS, where I was advised by [Kuldeep S. Meel](https://www.cs.toronto.edu/~meel/). Prior to that I received a B.Tech. in Computer Science and Engineering from IIT-Guwahati.
 
-I'm broadly interested in the theory and practice of *probabilistic formal methods*. Most of my work is on developing techniques in *distribution testing* with the aim of faster verification tools for real-world distributions, such as samplers, generative models, and bandits. More generally, I am interested in the use of formal methods (like *combinatorial solving*) in machine learning.
+I'm broadly interested in the theory and practice of *probabilistic formal methods*. Most of my work is on developing techniques in *distribution testing* with the aim of faster verification tools for real-world distributions, such as samplers, generative models, and bandits.
 
 Here is my [CV](cv-yash.pdf). You can reach me at [yashppote@gmail.com](mailto:yashppote@gmail.com).
 
@@ -14,7 +14,7 @@ Here is my [CV](cv-yash.pdf). You can reach me at [yashppote@gmail.com](mailto:y
 
 ## News
 
-<!-- Show only the latest ~5 items here. Older items live in news.md (/news/). -->
+<!-- Show only the latest 4 items here. Older items live in news.md (/news/). -->
 <div class="news">
   <div class="news-item">
     <div class="news-date">December 2026</div>
@@ -31,10 +31,6 @@ Here is my [CV](cv-yash.pdf). You can reach me at [yashppote@gmail.com](mailto:y
   <div class="news-item">
     <div class="news-date">June 2026</div>
     <div class="news-body"><a href="http://arxiv.org/abs/2605.23225">Entropy Equivalence Testing</a> accepted at <strong>RANDOM 2026</strong>.</div>
-  </div>
-  <div class="news-item">
-    <div class="news-date">May 2026</div>
-    <div class="news-body">New preprint: <a href="http://arxiv.org/abs/2605.23225">Entropy Equivalence Testing</a> (with Clément L. Canonne, Jonathan Scarlett, Joy Qiping Yang).</div>
   </div>
 </div>
 
