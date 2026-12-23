@@ -18,5 +18,7 @@ sass:
 nav:
  - name: "CV"
    link: "cv-yash.pdf"
+ - name: "Publications"
+   link: "/#publications"
 # - name: "Statement"
 #   link: "statement-yash.pdf"

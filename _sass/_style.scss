@@ -50,6 +50,12 @@ hr {
 .nav-list {
     list-style-type: none;
     margin: 0 5px 0 10px;
+    &:not(:last-child) a {
+        margin-right: 10px;
+    }
+}
+#publications {
+    scroll-margin-top: 1rem;
 }
 .alignable {
     display: inline-block;
@@ -124,7 +130,7 @@ hr {
 		float: none;
 	}
 	#navlist li.nav-list {
-		margin: 0;
+		margin: 0 5px;
 	}
 }
 
