@@ -10,7 +10,7 @@ I am a Research Fellow (postdoc) at the [National University of Singapore](https
 I'm broadly interested in the theory and practice of *probabilistic formal methods*. Most of my work is on developing techniques in *distribution testing* with the aim of faster verification tools for real-world distributions, such as samplers, generative models, and bandits.  More generally, I am interested in the use of formal methods (like *combinatorial solving*) in machine learning.
 
 
-Here is my [CV](cv-yash.pdf). You can reach me at [yashppote@gmail.com](mailto:yashppote@gmail.com).
+Here is my [CV](/cv.pdf). You can reach me at [yashppote@gmail.com](mailto:yashppote@gmail.com).
 
 
 ---
